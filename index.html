@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PASTELERIA CREATIVA DULCE FINA</title>
+
+<!-- Fuentes elegantes -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Poppins", sans-serif;
+        background: #e0f7fa;
+        color: #333;
+    }
+
+    header {
+        background: linear-gradient(135deg, #00bcd4, #ffd700);
+        padding: 40px 20px;
+        text-align: center;
+        color: white;
+    }
+
+    header h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 3rem;
+        letter-spacing: 4px;
+        margin: 0;
+    }
+
+    .descripcion {
+        text-align: center;
+        padding: 40px 20px;
+        font-size: 18px;
+        max-width: 900px;
+        margin: 0 auto;
+        color: #004d40;
+    }
+
+    .botones {
+        text-align: center;
+        margin: 30px 0;
+    }
+
+    .botones button {
+        margin: 0 10px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 6px;
+        background-color: #ffd700;
+        color: #004d40;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+        font-size: 16px;
+    }
+
+    .botones button:hover {
+        background-color: #ffc107;
+    }
+
+    .seccion {
+        display: none;
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .seccion.active {
+        display: block;
+    }
+
+    .seccion h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 28px;
+        margin-bottom: 10px;
+        color: #004d40;
+        border-bottom: 3px solid #ffd700;
+        display: inline-block;
+        padding-bottom: 6px;
+    }
+
+    .texto-seccion {
+        font-size: 17px;
+        max-width: 800px;
+        margin: 10px auto 30px auto;
+        color: #005f56;
+    }
+
+    .galeria {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .item {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        transition: transform 0.3s;
+        border-top: 5px solid #ffd700;
+    }
+
+    .item:hover {
+        transform: scale(1.05);
+    }
+
+    .item img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        background-color: #b2ebf2;
+        border-radius: 6px;
+    }
+
+    .item p {
+        margin-top: 10px;
+        font-size: 15px;
+        padding: 0 5px;
+    }
+
+    footer {
+        background-color: #004d40;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        margin-top: 30px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>PASTELERIA CREATIVA DULCE FINA</h1>
+</header>
+
+<div class="descripcion">
+    <p>Bienvenido a nuestro catálogo de pasteles, donde cada diseño es una obra de arte comestible. Descubre nuestras opciones para bodas, quinceaños y cumpleaños, cada pastel elaborado con dedicación, creatividad y los mejores ingredientes. Desde elegancia clásica hasta diseños modernos y coloridos, tenemos la opción perfecta para cada celebración. ¡Explora y déjate inspirar por nuestras creaciones!</p>
+</div>
+
+<div class="botones">
+    <button onclick="mostrarSeccion('bodas')">BODAS</button>
+    <button onclick="mostrarSeccion('15anos')">15 AÑOS</button>
+    <button onclick="mostrarSeccion('cumple')">CUMPLEAÑOS</button>
+</div>
+
+<!-- SECCIONES -->
+<section id="bodas" class="seccion active">
+    <h2>Pasteles de Bodas</h2>
+    <p class="texto-seccion">Diseñados especialmente para ese día único y lleno de amor. Nuestros pasteles de bodas combinan elegancia, delicadeza y detalle, creando piezas que complementan la celebración y reflejan la historia de cada pareja.</p>
+
+    <div class="galeria">
+        <div class="item"><img src="boda.png.jpeg"><p>Clasico blanco con detalles florales.</p></div>
+        <div class="item"><img src="boda1.png.jpeg"><p>Tonos blancos con delicadas rosas y acabado dorado.</p></div>
+        <div class="item"><img src="boda2.png.jpeg"><p>Elegancia clásica en blanco con toques florales rojos.</p></div>
+        <div class="item"><img src="boda3.png.jpeg"><p>Clasico blanco con rosas y hojas verdes.</p></div>
+        <div class="item"><img src="boda4.png.jpeg"><p>Diseño verde decorado con elegantes rosas doradas.</p></div>
+        <div class="item"><img src="boda5.png.jpeg"><p>Blanco delicado con rosas laterales.</p></div>
+    </div>
+</section>
+
+<section id="15anos" class="seccion">
+    <h2>Pasteles de 15 Años</h2>
+    <p class="texto-seccion">El cumpleaños número 15 es un momento especial lleno de ilusión y sueños. Nuestros pasteles destacan colores suaves, detalles brillantes y diseños juveniles que reflejan la personalidad de cada quinceañera.</p>
+
+    <div class="galeria">
+        <div class="item"><img src="quince.png.jpeg"><p>Esencia celeste en el tiempo.</p></div>
+        <div class="item"><img src="quince1.png.jpeg"><p>Dulce rosado con rosas rojas y decoracion elegante.</p></div>
+        <div class="item"><img src="quince2.png.jpeg"><p>Encanto amarillo con leche.</p></div>
+        <div class="item"><img src="quince3.png.jpeg"><p>Celeste elegante con relleno suave.</p></div>
+        <div class="item"><img src="quince4.png.jpeg"><p>Verde natural con mariposas.</p></div>
+        <div class="item"><img src="quince5.png.jpeg"><p>Flores de encanto rojo con blanco.</p></div>
+    </div>
+</section>e3
+
+<section id="cumple" class="seccion">
+    <h2>Pasteles de Cumpleaños</h2>
+    <p class="texto-seccion">Cada cumpleaños es una nueva historia por celebrar. Desde diseños divertidos hasta estilos modernos o temáticos, nuestros pasteles hacen que cada celebración sea única y deliciosa.</p>
+
+    <div class="galeria">
+        <div class="item"><img src="cumple.png.jpeg"><p>Color y diversión para todas las edades.</p></div>
+        <div class="item"><img src="cumple1.png.jpeg"><p>Princesas en colores pasteles.</p></div>
+        <div class="item"><img src="cumple2.png.jpeg"><p>Angelitos de azul y rosa.</p></div>
+        <div class="item"><img src="cumple3.png.jpeg"><p>Minnie Mouse con capas de sabores.</p></div>
+        <div class="item"><img src="cumple4.png.jpeg"><p>Sabores reales de blanco y celeste.</p></div>
+        <div class="item"><img src="cumple5.png.jpeg"><p>Frutal natural dorado.</p></div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Pastelería Creativa Dulce Fina — Momentos que se disfrutan
+</footer>
+
+<script>
+function mostrarSeccion(seccionId){
+    const secciones = document.querySelectorAll('.seccion');
+    secciones.forEach(sec => sec.classList.remove('active'));
+    document.getElementById(seccionId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
